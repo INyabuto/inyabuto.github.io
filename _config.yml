@@ -7,9 +7,9 @@
 title: Random Collection
 author:
   name: Isaiah Nyabuto
-  email: isaiahnyabuto@gmail.com
+  #email: isaiahnyabuto@gmail.com
 description: >- # this means to ignore newlines until "baseurl:"
-  Thoughts, notes, and illustrations of concepts, tools and lessons learnt.
+  Thoughts, notes, and illustrations of concepts, tools and lessons gathered through research and experience.
 baseurl: "" # the subpath of your site, e.g. /blog
 url: "" # the base hostname & protocol for your site, e.g. http://example.com
 #twitter_username: INyabuto
