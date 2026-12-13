@@ -1,0 +1,121 @@
+---
+---
+
+@import "minima";
+
+.site-header, .site-footer {
+  display: none !important;
+}
+
+.wrapper {
+  max-width: 650px !important;
+  padding: 0 24px !important;
+}
+
+.page-content {
+  padding: 64px 0 80px !important;
+}
+
+.minimal-header {
+  font-size: 2rem;
+  margin-bottom: 0.5rem;
+}
+
+.minimal-tagline {
+  font-size: 1.125rem;
+  color: #666;
+  margin-bottom: 2rem;
+}
+
+.minimal-post-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+
+  li {
+    margin-bottom: 0.75rem;
+  }
+  
+  a {
+    text-decoration: none;
+    position: relative;
+    
+    &:hover {
+      text-decoration: underline;
+      text-underline-offset: 4px;
+    }
+  }
+}
+
+.minimal-footer-nav {
+  margin-top: 3rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid #eee;
+  
+  a {
+    text-decoration: none;
+    margin-right: 0.5rem;
+    &:hover {
+      text-decoration: underline;
+    }
+  }
+}
+
+.minimal-back {
+  margin-bottom: 2rem;
+  
+  a {
+    text-decoration: none;
+    font-weight: 600;
+    
+    &:hover {
+      text-decoration: underline;
+      text-underline-offset: 4px;
+    }
+  }
+}
+
+.minimal-post-footer {
+  margin-top: 3rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid #eee;
+  color: #8b949e;
+  font-size: 0.9rem;
+  
+  a {
+    color: inherit;
+    &:hover {
+      color: #333;
+    }
+  }
+}
+
+@media (prefers-color-scheme: dark) {
+  body {
+    background-color: #0d1117;
+    color: #e6edf3;
+  }
+  
+  .minimal-tagline {
+    color: #8b949e;
+  }
+  
+  a {
+    color: #58a6ff;
+  }
+  
+  .minimal-post-list a {
+    color: #e6edf3;
+    &:hover {
+      color: #58a6ff;
+    }
+  }
+  
+  .minimal-footer-nav, .minimal-post-footer {
+    border-top-color: #30363d;
+  }
+  
+  .minimal-post-footer a:hover {
+    color: #e6edf3;
+  }
+}
