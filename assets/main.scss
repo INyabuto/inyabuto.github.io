@@ -364,3 +364,62 @@ table {
     padding: 0.45rem 0.15rem;
   }
 }
+
+/* Consistent spacing, typography, and wrapping across pages and posts */
+.post p,
+.post ul,
+.post ol {
+  margin-top: 0;
+  margin-bottom: 1.35rem;
+}
+
+.post ul,
+.post ol {
+  padding-left: 1.4rem;
+}
+
+.post li {
+  margin-bottom: 0.75rem;
+  font-size: 1.05rem;
+  line-height: 1.65;
+}
+
+.post p {
+  font-size: 1.05rem;
+  line-height: 1.65;
+}
+
+.post p,
+.post li,
+.post a {
+  overflow-wrap: break-word;
+  word-wrap: break-word;
+}
+
+@media (max-width: 600px) {
+  .wrapper {
+    padding: 3.25rem max(2rem, env(safe-area-inset-right)) 4.5rem max(2rem, env(safe-area-inset-left));
+  }
+
+  .back-link {
+    display: inline-block;
+    margin-bottom: 1.6rem;
+    font-size: 1.02rem;
+  }
+
+  h1,
+  .post-title {
+    font-size: 2.1rem;
+    line-height: 1.2;
+    margin-bottom: 1.5rem;
+  }
+
+  .post p,
+  .post li {
+    font-size: 1.08rem;
+  }
+
+  .post li {
+    margin-bottom: 0.85rem;
+  }
+}
