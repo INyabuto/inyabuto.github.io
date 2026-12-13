@@ -2,7 +2,7 @@
 layout: post
 title:  "What is FHIR?"
 date:   2024-05-01 13:07:04 +0300
-categories: Intro to FHIR
+categories: Healthcare Standards
 ---
 <span style="font-size:150%;">FHIR  <=  </span> <span style="font-size:150%;">F</span>ast  <span style="font-size:150%;">H</span>ealthcare  <span style="font-size:150%;">I</span>nteroperability  <span style="font-size:150%;">R</span>esources
 
