@@ -31,9 +31,9 @@ body {
 }
 
 .wrapper {
-  max-width: 720px;
+  max-width: 640px;
   margin: 0 auto;
-  padding: 3.5rem 1.5rem 4rem;
+  padding: 4rem;
 }
 
 h1, h2, h3, h4 {
@@ -94,27 +94,27 @@ a:hover {
 .minimal-post-list {
   list-style: none;
   padding-left: 0;
-  margin: 2rem 0;
+  margin: 1.5rem 0;
 }
 
 .minimal-post-list li {
-  display: flex;
-  justify-content: space-between;
-  align-items: baseline;
-  gap: 1rem;
-  padding: 0.65rem 0;
-  border-bottom: 1px solid var(--border);
-  margin-bottom: 0;
+  margin-bottom: 1.25rem;
 }
 
 .minimal-footer-nav {
-  margin-top: 2.5rem;
-  padding-top: 1.25rem;
-  border-top: 1px solid var(--border);
-  display: flex;
-  flex-wrap: wrap;
-  gap: 1.25rem;
+  margin-top: 1.5rem;
   font-size: 1.05rem;
+}
+
+.minimal-footer-nav p {
+  margin-bottom: 1.25rem;
+}
+
+hr {
+  border: 0;
+  height: 1px;
+  background-color: var(--border);
+  margin: 2.5rem 0;
 }
 
 .minimal-back {
@@ -210,7 +210,7 @@ table {
 
 @media (max-width: 600px) {
   .wrapper {
-    padding: 3.25rem max(1.5rem, env(safe-area-inset-right)) 4.5rem max(1.5rem, env(safe-area-inset-left));
+    padding: 4rem max(4rem, env(safe-area-inset-right)) 4rem max(4rem, env(safe-area-inset-left));
   }
 
   h1, .post-title {
@@ -227,17 +227,12 @@ table {
   }
 
   .minimal-post-list li {
-    flex-direction: column;
-    align-items: flex-start;
-    gap: 0.2rem;
-    padding: 0.7rem 0;
+    margin-bottom: 1rem;
   }
 
   /* Comfortable tap targets */
   .minimal-footer-nav {
-    margin-top: 2rem;
-    padding-top: 1rem;
-    gap: 0.5rem 1.25rem;
+    margin-top: 1.5rem;
   }
 
   .minimal-footer-nav a, .minimal-back a {

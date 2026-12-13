@@ -6,6 +6,8 @@ layout: default
   <h1 class="minimal-header">{{ site.author.name | default: site.author | default: site.title }}</h1>
   <p class="minimal-tagline">{{ site.description }}</p>
 
+  <hr class="minimal-divider">
+
   <ul class="minimal-post-list">
     {% for post in site.posts limit:12 %}
       <li>
@@ -14,10 +16,12 @@ layout: default
     {% endfor %}
   </ul>
 
+  <hr class="minimal-divider">
+
   <nav class="minimal-footer-nav">
-    <a href="{{ '/archive/' | relative_url }}">Archive</a> &middot; 
-    <a href="{{ '/categories/' | relative_url }}">Categories</a> &middot; 
-    <a href="{{ '/about/' | relative_url }}">About</a> &middot; 
-    <a href="{{ '/contact/' | relative_url }}">Contact</a>
+    <p><a href="{{ '/archive/' | relative_url }}">Archive</a></p>
+    <p><a href="{{ '/categories/' | relative_url }}">Categories</a></p>
+    <p><a href="{{ '/about/' | relative_url }}">About</a></p>
+    <p><a href="{{ '/contact/' | relative_url }}">Contact</a></p>
   </nav>
 </div>
