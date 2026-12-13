@@ -7,7 +7,7 @@ description: >-
 baseurl: ""
 url: ""
 
-# theme: minima
+theme: null
 plugins:
   - jekyll-feed
   - jekyll-seo-tag
@@ -16,6 +16,3 @@ header_pages:
   - about.markdown
 
 show_excerpts: false
-
-minima:
-  skin: classic

@@ -27,6 +27,7 @@ body {
   color: var(--text);
   font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
   line-height: 1.65;
+  font-size: 17px;
 }
 
 .wrapper {
@@ -44,34 +45,36 @@ h1, h2, h3, h4 {
 }
 
 h1 {
-  font-size: 1.9rem;
+  font-size: 2.2rem;
   margin-top: 0;
 }
 
 h2 {
-  font-size: 1.35rem;
+  font-size: 1.75rem;
 }
 
 h3 {
-  font-size: 1.1rem;
+  font-size: 1.35rem;
 }
 
 p, ul, ol, blockquote, pre, table {
   margin-top: 0;
-  margin-bottom: 1.25rem;
+  margin-bottom: 1.35rem;
 }
 
 ul, ol {
   padding-left: 1.4rem;
 }
 
-li + li {
-  margin-top: 0.35rem;
+li {
+  margin-bottom: 0.75rem;
 }
 
 a {
   color: var(--accent);
   text-decoration: none;
+  overflow-wrap: break-word;
+  word-wrap: break-word;
 }
 
 a:hover {
@@ -79,14 +82,13 @@ a:hover {
 }
 
 /* Home layout */
-.minimal-home .site-title {
+.home .minimal-header {
   margin-bottom: 0.5rem;
 }
 
-.minimal-home .site-description,
-.post-meta {
+.home .minimal-tagline {
   color: var(--muted);
-  font-size: 0.95rem;
+  font-size: 1.05rem;
 }
 
 .minimal-post-list {
@@ -100,8 +102,9 @@ a:hover {
   justify-content: space-between;
   align-items: baseline;
   gap: 1rem;
-  padding: 0.45rem 0;
+  padding: 0.65rem 0;
   border-bottom: 1px solid var(--border);
+  margin-bottom: 0;
 }
 
 .minimal-footer-nav {
@@ -111,6 +114,28 @@ a:hover {
   display: flex;
   flex-wrap: wrap;
   gap: 1.25rem;
+  font-size: 1.05rem;
+}
+
+.minimal-back {
+  margin-bottom: 1.6rem;
+  font-size: 1.05rem;
+}
+
+.post-header {
+  margin-bottom: 2rem;
+}
+
+.post-title {
+  font-size: 2.2rem;
+  margin-bottom: 0.5rem;
+}
+
+.minimal-post-footer {
+  margin-top: 3rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--border);
+  color: var(--muted);
   font-size: 0.95rem;
 }
 
@@ -168,19 +193,8 @@ img {
   height: auto;
 }
 
-@media (max-width: 600px) {
-  .wrapper {
-    padding: 2.25rem 1.15rem 3rem;
-  }
-
-  .minimal-post-list li {
-    flex-direction: column;
-    gap: 0.15rem;
-  }
-}
-
 /* Prevent long URLs, inline code, or titles from causing horizontal page scroll */
-h1, h2, h3, p, li, a {
+h1, h2, h3, p, li, a, span {
   overflow-wrap: break-word;
   word-wrap: break-word;
 }
@@ -195,26 +209,17 @@ table {
 }
 
 @media (max-width: 600px) {
-  html {
-    font-size: 15.5px;
-  }
-
   .wrapper {
-    padding: 1.75rem max(1.1rem, env(safe-area-inset-right)) 3rem max(1.1rem, env(safe-area-inset-left));
+    padding: 3.25rem max(1.5rem, env(safe-area-inset-right)) 4.5rem max(1.5rem, env(safe-area-inset-left));
   }
 
-  h1 {
-    font-size: 1.55rem;
+  h1, .post-title {
+    font-size: 2rem;
     line-height: 1.25;
   }
 
   h2 {
-    font-size: 1.25rem;
-  }
-
-  .minimal-home .site-description {
-    font-size: 0.92rem;
-    line-height: 1.55;
+    font-size: 1.5rem;
   }
 
   .minimal-post-list {
@@ -228,18 +233,14 @@ table {
     padding: 0.7rem 0;
   }
 
-  .minimal-post-list .post-meta {
-    font-size: 0.85rem;
-  }
-
-  /* Comfortable tap targets (at least 44px height) for mobile thumbs */
+  /* Comfortable tap targets */
   .minimal-footer-nav {
     margin-top: 2rem;
     padding-top: 1rem;
     gap: 0.5rem 1.25rem;
   }
 
-  .minimal-footer-nav a {
+  .minimal-footer-nav a, .minimal-back a {
     display: inline-block;
     padding: 0.45rem 0;
   }
@@ -248,178 +249,5 @@ table {
     padding: 0.85rem;
     font-size: 0.84rem;
     border-radius: 5px;
-  }
-}
-
-/* Home layout (matches _layouts/home.html) */
-.home h1 {
-  margin-bottom: 0.5rem;
-}
-
-.home > p {
-  color: var(--muted);
-  font-size: 0.98rem;
-}
-
-.home ul {
-  list-style: none;
-  padding-left: 0;
-  margin: 1.75rem 0;
-}
-
-.home ul li {
-  display: flex;
-  justify-content: space-between;
-  align-items: baseline;
-  gap: 1rem;
-  padding: 0.65rem 0;
-  border-bottom: 1px solid var(--border);
-}
-
-.home nav {
-  margin-top: 2rem;
-  padding-top: 1.25rem;
-  border-top: 1px solid var(--border);
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 0.5rem 0.75rem;
-  font-size: 0.95rem;
-}
-
-@media (max-width: 600px) {
-  .wrapper {
-    padding: 1.75rem max(1.15rem, env(safe-area-inset-right)) 3rem max(1.15rem, env(safe-area-inset-left));
-  }
-
-  .home h1 {
-    font-size: 1.6rem;
-  }
-
-  .home ul li {
-    flex-direction: column;
-    align-items: flex-start;
-    gap: 0.25rem;
-    padding: 0.75rem 0;
-  }
-
-  .home nav a {
-    display: inline-block;
-    padding: 0.45rem 0.15rem;
-  }
-}/* Home layout (matches _layouts/home.html) */
-.home h1 {
-  margin-bottom: 0.5rem;
-}
-
-.home > p {
-  color: var(--muted);
-  font-size: 0.98rem;
-}
-
-.home ul {
-  list-style: none;
-  padding-left: 0;
-  margin: 1.75rem 0;
-}
-
-.home ul li {
-  display: flex;
-  justify-content: space-between;
-  align-items: baseline;
-  gap: 1rem;
-  padding: 0.65rem 0;
-  border-bottom: 1px solid var(--border);
-}
-
-.home nav {
-  margin-top: 2rem;
-  padding-top: 1.25rem;
-  border-top: 1px solid var(--border);
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 0.5rem 0.75rem;
-  font-size: 0.95rem;
-}
-
-@media (max-width: 600px) {
-  .wrapper {
-    padding: 1.75rem max(1.15rem, env(safe-area-inset-right)) 3rem max(1.15rem, env(safe-area-inset-left));
-  }
-
-  .home h1 {
-    font-size: 1.6rem;
-  }
-
-  .home ul li {
-    flex-direction: column;
-    align-items: flex-start;
-    gap: 0.25rem;
-    padding: 0.75rem 0;
-  }
-
-  .home nav a {
-    display: inline-block;
-    padding: 0.45rem 0.15rem;
-  }
-}
-
-/* Consistent spacing, typography, and wrapping across pages and posts */
-.post p,
-.post ul,
-.post ol {
-  margin-top: 0;
-  margin-bottom: 1.35rem;
-}
-
-.post ul,
-.post ol {
-  padding-left: 1.4rem;
-}
-
-.post li {
-  margin-bottom: 0.75rem;
-  font-size: 1.05rem;
-  line-height: 1.65;
-}
-
-.post p {
-  font-size: 1.05rem;
-  line-height: 1.65;
-}
-
-.post p,
-.post li,
-.post a {
-  overflow-wrap: break-word;
-  word-wrap: break-word;
-}
-
-@media (max-width: 600px) {
-  .wrapper {
-    padding: 3.25rem max(2rem, env(safe-area-inset-right)) 4.5rem max(2rem, env(safe-area-inset-left));
-  }
-
-  .back-link {
-    display: inline-block;
-    margin-bottom: 1.6rem;
-    font-size: 1.02rem;
-  }
-
-  h1,
-  .post-title {
-    font-size: 2.1rem;
-    line-height: 1.2;
-    margin-bottom: 1.5rem;
-  }
-
-  .post p,
-  .post li {
-    font-size: 1.08rem;
-  }
-
-  .post li {
-    margin-bottom: 0.85rem;
   }
 }
