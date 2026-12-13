@@ -1,121 +1,180 @@
 ---
 ---
 
-@import "minima";
+:root {
+  --bg: #121212;
+  --surface: #1b1b1b;
+  --text: #e6e6e6;
+  --muted: #9e9e9e;
+  --accent: #7aa2f7;
+  --border: #2c2c2c;
+}
 
-.site-header, .site-footer {
-  display: none !important;
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 16px;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  background-color: var(--bg);
+  color: var(--text);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  line-height: 1.65;
 }
 
 .wrapper {
-  max-width: 650px !important;
-  padding: 0 24px !important;
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 3.5rem 1.5rem 4rem;
 }
 
-.page-content {
-  padding: 64px 0 80px !important;
+h1, h2, h3, h4 {
+  color: #ffffff;
+  font-weight: 600;
+  line-height: 1.3;
+  margin-top: 2rem;
+  margin-bottom: 0.75rem;
 }
 
-.minimal-header {
-  font-size: 2rem;
+h1 {
+  font-size: 1.9rem;
+  margin-top: 0;
+}
+
+h2 {
+  font-size: 1.35rem;
+}
+
+h3 {
+  font-size: 1.1rem;
+}
+
+p, ul, ol, blockquote, pre, table {
+  margin-top: 0;
+  margin-bottom: 1.25rem;
+}
+
+ul, ol {
+  padding-left: 1.4rem;
+}
+
+li + li {
+  margin-top: 0.35rem;
+}
+
+a {
+  color: var(--accent);
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+/* Home layout */
+.minimal-home .site-title {
   margin-bottom: 0.5rem;
 }
 
-.minimal-tagline {
-  font-size: 1.125rem;
-  color: #666;
-  margin-bottom: 2rem;
+.minimal-home .site-description,
+.post-meta {
+  color: var(--muted);
+  font-size: 0.95rem;
 }
 
 .minimal-post-list {
   list-style: none;
-  padding: 0;
-  margin: 0;
+  padding-left: 0;
+  margin: 2rem 0;
+}
 
-  li {
-    margin-bottom: 0.75rem;
-  }
-  
-  a {
-    text-decoration: none;
-    position: relative;
-    
-    &:hover {
-      text-decoration: underline;
-      text-underline-offset: 4px;
-    }
-  }
+.minimal-post-list li {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 1rem;
+  padding: 0.45rem 0;
+  border-bottom: 1px solid var(--border);
 }
 
 .minimal-footer-nav {
-  margin-top: 3rem;
-  padding-top: 1.5rem;
-  border-top: 1px solid #eee;
-  
-  a {
-    text-decoration: none;
-    margin-right: 0.5rem;
-    &:hover {
-      text-decoration: underline;
-    }
-  }
+  margin-top: 2.5rem;
+  padding-top: 1.25rem;
+  border-top: 1px solid var(--border);
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.25rem;
+  font-size: 0.95rem;
 }
 
-.minimal-back {
-  margin-bottom: 2rem;
-  
-  a {
-    text-decoration: none;
-    font-weight: 600;
-    
-    &:hover {
-      text-decoration: underline;
-      text-underline-offset: 4px;
-    }
-  }
-}
-
-.minimal-post-footer {
-  margin-top: 3rem;
-  padding-top: 1.5rem;
-  border-top: 1px solid #eee;
-  color: #8b949e;
+/* Code, quotes, tables, images */
+code, pre {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
   font-size: 0.9rem;
-  
-  a {
-    color: inherit;
-    &:hover {
-      color: #333;
-    }
-  }
 }
 
-@media (prefers-color-scheme: dark) {
-  body {
-    background-color: #0d1117;
-    color: #e6edf3;
+code {
+  background-color: var(--surface);
+  padding: 0.15rem 0.35rem;
+  border-radius: 4px;
+}
+
+pre {
+  background-color: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  padding: 1rem;
+  overflow-x: auto;
+  line-height: 1.5;
+}
+
+pre code {
+  background: none;
+  padding: 0;
+}
+
+blockquote {
+  margin-left: 0;
+  padding-left: 1rem;
+  border-left: 3px solid var(--border);
+  color: var(--muted);
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.95rem;
+}
+
+th, td {
+  padding: 0.6rem 0.75rem;
+  border: 1px solid var(--border);
+  text-align: left;
+}
+
+th {
+  background-color: var(--surface);
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+@media (max-width: 600px) {
+  .wrapper {
+    padding: 2.25rem 1.15rem 3rem;
   }
-  
-  .minimal-tagline {
-    color: #8b949e;
-  }
-  
-  a {
-    color: #58a6ff;
-  }
-  
-  .minimal-post-list a {
-    color: #e6edf3;
-    &:hover {
-      color: #58a6ff;
-    }
-  }
-  
-  .minimal-footer-nav, .minimal-post-footer {
-    border-top-color: #30363d;
-  }
-  
-  .minimal-post-footer a:hover {
-    color: #e6edf3;
+
+  .minimal-post-list li {
+    flex-direction: column;
+    gap: 0.15rem;
   }
 }
