@@ -1,8 +1,16 @@
 ---
 layout: post
-title: "Short Post?"
-date: 2024-05-01 13:07:04 +0300
+title: "New Immigrant Mistakes"
+date: 2024-10-01 13:07:04 +0300
 categories: 
 ---
 
-This is a one line post. Thats it!!
+New Immigrant mistakes I'm re-learning while transitioning in the US.
+
+- Only plan after you arrive. 
+- Listen to everyone but make your own judgement. 
+- Do not settle for less.
+- Learn to ask questions.
+- Speak to everyone in their own local language. 
+- Learn fast.
+- Make new friends. 
