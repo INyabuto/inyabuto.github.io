@@ -11,7 +11,8 @@ New Immigrant mistakes I'm re-learning while transitioning in the US.
 - Listen to everyone but make your own judgement. 
 - Do not settle for less.
 - Learn to ask questions.
-- Meet the locals and their language. 
+- Meet the locals and learn to talk in their language. 
 - Learn fast.
 - Trust in God.
-- Be open to new friends. 
+- Be open to make new friends. 
+- Travel every season. 
